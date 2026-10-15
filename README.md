@@ -1,5 +1,5 @@
 # 💫 About Me:
-# Hi, I'm Reinhard 👋<br><br>A high school student (12th grade) in Indonesia with an interest in technology, business, and software development.<br><br>- I'm currently working on **CiberMart**, a pre-order app for my school<br>- I'm looking for help with 3D modeling for a Roblox game concept<br>- I'm currently learning **web and app development** through the CiberMart project.<br><br>Reel free to reach out if you have any interesting ideas!
+# Hi, I'm Reinhard 👋<br><br>A high school student (12th grade) in Indonesia with an interest in technology, business, and software development.<br><br>- I'm currently working on **CiberMart**, a pre-order app for my school<br>- I'm currently learning **web and app development** through the CiberMart project.<br><br>Reel free to reach out if you have any interesting ideas!
 
 
 ## 🌐 Socials:
