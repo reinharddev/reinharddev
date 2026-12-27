@@ -1,6 +1,6 @@
 # Hi, I'm Reinhard Dave Yunardi 👋
 
-Co-founder & CTO of [Nusaforma](https://www.nusaforma.com), a small team from Indonesia building websites and systems for students and small businesses.
+CTO of [Nusaforma](https://www.nusaforma.com), a small team from Indonesia building websites and systems for students and small businesses.
 
 - 🛠️ Building Nusaforma's website and admin panel ([live demos](https://www.nusaforma.com/proyek))
 - 📱 Also worked on **CiberMart**, a pre-order app for my school
